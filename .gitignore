@@ -1,0 +1,21 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Dataset files
+*.csv
+*.csv.gz
+*.xlsx
+
+# Secrets
+.env
+
+# Temporary files
+*.log
+.ipynb_checkpoints/
+
+Technical_Assessment_Language_Translation_System_5.pdf
